@@ -2,7 +2,7 @@
 
 I build APIs and data services in Go and PostgreSQL. At **ODVA Digital Company**, my work has included an agribusiness ERP, payment integrations for self-service retail and sales analytics.
 
-[Email](mailto:spwground@gmail.com) · [Telegram](https://t.me/gergievdavid) · [LinkedIn](https://www.linkedin.com/in/%D0%B4%D0%B0%D0%B2%D0%B8%D0%B4-%D0%B3%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2-9023b0369/)
+[Email](mailto:spwground@gmail.com) · [Telegram](https://t.me/gergievdavid) · [LinkedIn](https://www.linkedin.com/in/gergievdavid/)
 
 ## Selected work
 
