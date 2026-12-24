@@ -24,6 +24,10 @@ A Go API for files and JSON documents. Readers can access their own documents, p
 
 [Cache implementation](https://github.com/DavidJackso/document-service/blob/main/internal/cache/lru.go) · [HTTP tests](https://github.com/DavidJackso/document-service/blob/main/internal/handler/api_test.go) · [OpenAPI](https://github.com/DavidJackso/document-service/blob/main/docs/openapi.yaml)
 
+### [ESP-IDF Tools for Zed](https://github.com/DavidJackso/zed-esp-idf) · Embedded development
+
+I built `espctl`, a Go CLI for working with ESP-IDF from the terminal or Zed. It checks the toolchain on Linux, macOS and Windows. On Linux and WSL2, it also creates projects, builds and flashes firmware, and opens a serial monitor.
+
 ## Starter kit
 
 [go-template](https://github.com/DavidJackso/go-template) is my starting point for Go HTTP services with chi, pgx, migrations, JWT authentication, structured logs and graceful shutdown.
