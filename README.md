@@ -1,158 +1,29 @@
-# Hi, I'm David Gergiev
+# David Gergiev · Go backend engineer
 
-**Backend Engineer (Go)**
+I build APIs and data services in Go and PostgreSQL. At **ODVA Digital Company**, my work has included an agribusiness ERP, payment integrations for self-service retail and sales analytics.
 
-Building distributed systems, backend platforms and business-critical services with Go and PostgreSQL.
+[Email](mailto:spwground@gmail.com) · [Telegram](https://t.me/gergievdavid) · [LinkedIn](https://www.linkedin.com/in/%D0%B4%D0%B0%D0%B2%D0%B8%D0%B4-%D0%B3%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2-9023b0369/)
 
-Currently developing production systems for ERP platforms, payment processing, AI-powered analytics and a multi-tenant Backend-as-a-Service platform.
+## Selected work
 
----
+### [Nerion](https://github.com/DavidJackso/Nerion) · Multi-tenant data platform
 
-## About Me
+Each workspace gets a separate PostgreSQL schema. Users define tables and fields through the API, manage access with roles and API keys, and work with records through REST endpoints.
 
-Backend Engineer of commercial experience building backend systems from architecture design to production deployment.
+[Schema management](https://github.com/DavidJackso/Nerion/blob/main/internal/service/schema.go) · [Workspace membership](https://github.com/DavidJackso/Nerion/blob/main/internal/service/member.go) · [Nuxt client](https://github.com/DavidJackso/Nerion-Front)
 
-My expertise includes:
+### [K-Tify](https://github.com/DavidJackso/K-Tify) · Music streaming services
 
-- Distributed Systems
-- Backend Architecture
-- System Design
-- PostgreSQL
-- Microservices
-- Event-Driven Systems
-- API Design
-- Performance Optimization
-- High Availability
-- Fault Tolerance
+An HTTP gateway routes requests to Go services for authentication, tracks and playlists. I built this project to explore service boundaries, with gRPC contracts between services and a PostgreSQL database for each one.
 
-I enjoy solving complex engineering challenges involving scalability, reliability, data consistency and platform design.
+[API gateway](https://github.com/DavidJackso/K-Tify/tree/main/Api-Gateway) · [Protobuf contracts](https://github.com/DavidJackso/K-Tify/tree/main/protos/protos)
 
----
+### [Document service](https://github.com/DavidJackso/document-service) · Access control and caching
 
-## Featured Projects
+A Go API for files and JSON documents. Readers can access their own documents, public ones and those shared with them. Cached responses are keyed by reader, and writes invalidate the affected owner’s entries across readers.
 
-### Nerion — Backend-as-a-Service Platform
+[Cache implementation](https://github.com/DavidJackso/document-service/blob/main/internal/cache/lru.go) · [HTTP tests](https://github.com/DavidJackso/document-service/blob/main/internal/handler/api_test.go) · [OpenAPI](https://github.com/DavidJackso/document-service/blob/main/docs/openapi.yaml)
 
-A multi-tenant Backend-as-a-Service platform built from scratch.
+## Starter kit
 
-#### Highlights
-
-- Multi-tenant architecture using isolated PostgreSQL schemas
-- Dynamic schema engine with runtime table generation
-- Automatic REST API generation
-- JWT authentication and authorization
-- API key management
-- Role-based access control
-- OpenAPI generation
-- Realtime subscriptions
-- PostgreSQL Row Level Security
-- S3-compatible object storage
-
-**Tech Stack:** Go, PostgreSQL, pgx, JWT, Docker
-
----
-
-### K-TIFY — Distributed Music Streaming Platform
-
-Educational project focused on production-grade backend architecture.
-
-#### Highlights
-
-- API Gateway architecture
-- SSO Service
-- Tracks Service
-- Playlist Service
-- Separate PostgreSQL database per service
-- gRPC communication
-- JWT authentication
-- Correlation IDs
-- Structured logging
-- Health checks
-- GitHub Actions CI
-- Multi-stage Docker builds
-
-**Tech Stack:** Go, PostgreSQL, gRPC, Docker, GitHub Actions
-
----
-
-### PocketBase Enhanced
-
-Custom PocketBase fork with additional functionality, architectural improvements and platform extensions.
-
-#### Areas of Work
-
-- Backend extensions
-- Internal architecture improvements
-- Performance optimization
-- Platform customization
-
-**Tech Stack:** Go, SQLite, REST API
-
----
-
-## Tech Stack
-
-### Backend
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
-
-### Databases
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-D92C20?style=for-the-badge&logo=redis&logoColor=white)
-
-### Messaging
-
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-000000?style=for-the-badge&logo=apachekafka&logoColor=white)
-
-### Infrastructure
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
----
-
-## Professional Experience
-
-### Backend Engineer — ODVA Digital Company
-
-Projects:
-
-- ERP platform for agribusiness
-- Payment processing backend for self-service retail
-- AI-powered sales analytics platform
-- Nerion Backend-as-a-Service platform
-
-Key achievements:
-
-- Designed and developed backend systems from scratch
-- Built and maintained microservice architectures
-- Optimized PostgreSQL workloads by up to 10x
-- Migrated legacy functionality into Go services
-- Developed integrations with payment providers, CRM systems and external APIs
-
----
-
-## Current Interests
-
-- Distributed Systems
-- PostgreSQL Internals
-- Event-Driven Architecture
-- High-Load Systems
-- Go Runtime Internals
-- Database Performance
-- System Design
-
----
-
-## Contact
-
-📧 Email: spwground@gmail.com
-
-💬 Telegram: [Gergiev David](https://t.me/gergievdavid)
-
-🔗 LinkedIn: [Gergiev David](https://www.linkedin.com/in/%D0%B4%D0%B0%D0%B2%D0%B8%D0%B4-%D0%B3%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2-9023b0369/?isSelfProfile=true)
+[go-template](https://github.com/DavidJackso/go-template) is my starting point for Go HTTP services with chi, pgx, migrations, JWT authentication, structured logs and graceful shutdown.
